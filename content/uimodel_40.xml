@@ -1,0 +1,1289 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="40" info="Bejelentés készpénzfizetésről" mainDocumentId="40" major="10" minor="0" mukodesiMod="NORMAL" name="40" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Bejelentés készpénzfizetésről" webName="40" webOnell="false">
+    <Form id="40" name="40" webDefaultLength="4" webInfo="Bejelentés készpénzfizetésről" webName="40">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynGroup chainId="120002">
+            <ButtonText name="add" value="900000"/>
+            <ButtonText name="remove" value="900001"/>
+            <ButtonText name="first" value="900002"/>
+            <ButtonText name="next" value="900003"/>
+            <ButtonText name="prev" value="900004"/>
+            <ButtonText name="last" value="900005"/>
+            <ButtonText name="n_element" value="900006"/>
+        </DynGroup>
+        <DynamicStructure id="120008" maxCount="999">
+            <PartIndex fgId="120008" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120080" name="Azonosító adatok" wId="FG1">
+            <Fid>0A0001E001A</Fid>
+            <Fid>0A0001E003A</Fid>
+            <Fid>0A0001E004A</Fid>
+            <Fid>0A0001E017A</Fid>
+            <Fid>0A0001E016A</Fid>
+            <Fid>0A0001E002A</Fid>
+            <Fid>0A0001E018A</Fid>
+            <Fid>0A0001E019A</Fid>
+            <Fid>0A0001E020A</Fid>
+            <Layout label="Bejelentő adózó adatai" type="TITLE" wId="FG1_T1">
+                <Layout type="GROUP" wId="FG1_T1_G1">
+                    <Layout type="INLINE" wId="FG1_T1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_T1_G1_I1_IG1">
+                            <Field id="0A0001E001A" label="Adóazonosító jel" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Adóazon_jel" webLength="4" wId="FG1_T1_G1_I1_IG1_F1" calculated="false" default="false" help="D_7.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_T1_G1_I1_IG2">
+                            <Field id="0A0001E003A" label="Adószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Adószám" webLength="4" wId="FG1_T1_G1_I1_IG2_F1" calculated="false" default="false" help="D_8.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G2">
+                <Layout type="INLINE" wId="FG1_G2_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG1_G2_I1_IG1">
+                        <Field id="0A0001E004A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Adózó_neve" webLength="12" wId="FG1_G2_I1_IG1_F1" calculated="false" default="false" help="D_9.html" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Ügyintéző adatai" type="TITLE" wId="FG1_T3">
+                <Layout type="GROUP" wId="FG1_T3_G1">
+                    <Layout type="INLINE" wId="FG1_T3_G1_I1">
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG1_T3_G1_I1_IG1">
+                            <Field id="0A0001E017A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Üint_név" webLength="8" wId="FG1_T3_G1_I1_IG1_F1" calculated="false" default="false" help="D_29.html" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_T3_G1_I1_IG2">
+                            <Field id="0A0001E016A" label="Telefonszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Üint_telsz" webLength="4" wId="FG1_T3_G1_I1_IG2_F1" calculated="false" default="false" help="D_28.html" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Bejelentés adatai" type="TITLE" wId="FG1_T4">
+                <Layout type="HORIZONTAL" wId="FG1_T4_H1">
+                    <Field id="0A0001E002A" label="Hibásnak minősített bejelentés vonalkódja" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Vonalkód" webLength="4" wId="FG1_T4_H1_F1" calculated="false" default="false" help="D_6859.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H5">
+                <Field id="0A0001E018A" label="Bejelentés jellege" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_jelleg" webLength="2" wId="FG1_H5_F1" calculated="false" default="false" dynList="false" help="D_23338.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H6">
+                <Field id="0A0001E019A" label="Készpénzfizetés időpontja" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="Fiz_dátum" webLength="4" wId="FG1_H6_F1" calculated="false" default="false" help="D_30.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H7">
+                <Field id="0A0001E020A" label="Készpénzfizetések száma" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="főlap_02lapszám" webLength="2" wId="FG1_H7_F1" calculated="true" default="false" help="D_33.html" irids="3" mask="###" maxLength="3" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120002" chainView="HORIZONTAL" defaultGroup="false" index="1" maxCount="999" nextId="120008" toggleSwitch="true" type="DYNAMIC" fgroupType="NORMAL" id="120008" name="BEJELENTÉS készpénzfizetésről" wId="FG2">
+            <Fid>0CXXXXD50054A</Fid>
+            <Fid>0CXXXXD50055A</Fid>
+            <Fid>0CXXXXD50051A</Fid>
+            <Fid>0CXXXXD50052A</Fid>
+            <Fid>0CXXXXE50034A</Fid>
+            <Fid>0CXXXXE50042A</Fid>
+            <Fid>0CXXXXE50045A</Fid>
+            <Fid>0CXXXXE50047A</Fid>
+            <Fid>0CXXXXE50048A</Fid>
+            <Fid>0CXXXXF50056A</Fid>
+            <Fid>0CXXXXF50049A</Fid>
+            <Fid>0CXXXXG50058A</Fid>
+            <Fid>0CXXXXG50050A</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout label="A készpénzt befogadó (eladó) adatai" type="TITLE" wId="FG2_T1">
+                <Layout grid="12" longLabel="true" type="VERTICAL" wId="FG2_T1_V1">
+                    <Field id="0CXXXXD50054A" label="Név" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A1" webLength="12" wId="FG2_T1_V1_F1" calculated="false" default="false" help="D_24043.html" irids="8" maxLength="80" metaType="1"/>
+                </Layout>
+            </Layout>
+            <Layout grid="12" longLabel="true" type="VERTICAL" wId="FG2_V2">
+                <Field id="0CXXXXD50055A" label="Cím" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A2" webLength="12" wId="FG2_V2_F1" calculated="false" default="false" help="D_24044.html" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G3">
+                <Layout type="INLINE" wId="FG2_G3_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G3_I1_IG1">
+                        <Field id="0CXXXXD50051A" label="Adóazonosító jel" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A3_adóazonosító" webLength="4" wId="FG2_G3_I1_IG1_F1" calculated="false" default="false" help="D_24040.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G3_I1_IG2">
+                        <Field id="0CXXXXD50052A" label="Adószám" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="true" type="TEXT" vid="[02]B3_adószám" webLength="4" wId="FG2_G3_I1_IG2_F1" calculated="false" default="false" help="D_24041.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Készpénzfizetés adószámmal rendelkező jogi személyek, jogi személyiség nélküli társaságok, egyéb szervezetek és egyéni vállalkozók részére" type="TITLE" wId="FG2_T4">
+                <Layout type="HORIZONTAL" wId="FG2_T4_H1">
+                    <Field id="0CXXXXE50034A" label="Készpénzben kifizetett (bruttó) összeg összesen" labelGrid="4" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A4" webLength="4" wId="FG2_T4_H1_F1" calculated="false" default="false" help="D_23991.html" irids="3" mask="!Ft" maxLength="11" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="A kifizetett összeg áfa tartalom szerinti megoszlása" type="SUBTITLE" wId="FG2_ST5">
+                <Layout type="HORIZONTAL" wId="FG2_ST5_H1">
+                    <Field id="0CXXXXE50042A" label="Áfa tartalom: 21,26% (adókulcs 27%)" labelGrid="4" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A5" webLength="4" wId="FG2_ST5_H1_F1" calculated="false" default="false" help="D_24030.html" irids="3" mask="!Ft" maxLength="11" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H6">
+                <Field id="0CXXXXE50045A" label="Áfa tartalom: 15,25% (adókulcs 18%)" labelGrid="4" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A8" webLength="4" wId="FG2_H6_F1" calculated="false" default="false" help="D_24033.html" irids="3" mask="!Ft" maxLength="11" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H7">
+                <Field id="0CXXXXE50047A" label="Áfa tartalom: 4,76% (adókulcs 5%)" labelGrid="4" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A10" webLength="4" wId="FG2_H7_F1" calculated="false" default="false" help="D_24035.html" irids="3" mask="!Ft" maxLength="11" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H8">
+                <Field id="0CXXXXE50048A" label="ÁFA adómentes, illetve ÁFA tv. hatályon kívüli, kifizetett összeg" labelGrid="4" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A11" webLength="4" wId="FG2_H8_F1" calculated="true" default="false" help="D_24036.html" irids="10" mask="!Ft" maxLength="11" metaType="2"/>
+            </Layout>
+            <Layout label="Készpénzfizetés adóazonosító jellel rendelkező magánszemélyek részére" type="TITLE" wId="FG2_T9">
+                <Layout grid="12" longLabel="true" type="VERTICAL" wId="FG2_T9_V1">
+                    <Field id="0CXXXXF50056A" label="Vásárolt termék, szolgáltatás rövid megnevezése" labelGrid="4" labelPosition="TOP" mandatory="false" readonly="false" rows="2" searcher="false" type="TEXTAREA" vid="[02]A12" webLength="12" calculated="false" default="false" help="D_24045.html" irids="8" maxLength="160" metaType="1">
+                        <TextareaFid>0CXXXXF50057A</TextareaFid>
+                    </Field>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G10">
+                <Layout type="INLINE" wId="FG2_G10_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP">
+                        <Field id="120089" mandatory="false" readonly="false" searcher="false" separatorType="BEHUZAS" separatorValue="" style="" type="SEPARATOR" webLength="12" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G10_I1_IG2">
+                        <Field id="0CXXXXF50049A" label="Készpénzben kifizetett összeg" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A13" webLength="4" wId="FG2_G10_I1_IG2_F1" calculated="false" default="false" help="D_24037.html" irids="3" mask="!Ft" maxLength="11" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Készpénzfizetés adószámmal, adóazonosító jellel nem rendelkező személyek (elsődlegesen külföldi cégek, magánszemélyek) részére" type="TITLE" wId="FG2_T11">
+                <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG2_T11_V1">
+                    <Field id="0CXXXXG50058A" label="Vásárolt termék, szolgáltatás rövid megnevezése" labelPosition="TOP" mandatory="false" readonly="false" rows="2" searcher="false" type="TEXTAREA" vid="[02]A14" webLength="12" calculated="false" default="false" help="D_24047.html" irids="8" maxLength="160" metaType="1">
+                        <TextareaFid>0CXXXXG50059A</TextareaFid>
+                    </Field>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G12">
+                <Layout type="INLINE" wId="FG2_G12_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP">
+                        <Field id="120088" mandatory="false" readonly="false" searcher="false" separatorType="BEHUZAS" separatorValue="" style="" type="SEPARATOR" webLength="12" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G12_I1_IG2">
+                        <Field id="0CXXXXG50050A" label="Készpénzben kifizetett összeg" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A15" webLength="4" wId="FG2_G12_I1_IG2_F1" calculated="false" default="false" help="D_24039.html" irids="3" mask="!Ft" maxLength="11" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Új bejelentés"/>
+                <Text id="900001" value="Bejelentés törlése"/>
+                <Text id="900002" value="Első bejelentés"/>
+                <Text id="900003" value="Következő bejelentés"/>
+                <Text id="900004" value="Előző bejelentés"/>
+                <Text id="900005" value="Utolsó bejelentés"/>
+                <Text id="900006" value=". bejelentés"/>
+            </Language>
+        </Languages>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120027" leaf="true" name="40 - BEJELENTÉS készpénzfizetésről" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120080</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120001" leaf="true" name="BEJELENTÉS készpénzfizetésről" parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120008</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120027"/>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>14956</CalcId>
+            <Msg>A " BEJELENTÉS készpénzfizetésről " menüpont akkor tölthetők ki, ha készpénzfizetés időpontja 2016.01.01 vagy azt követő dátum. (Hibakód=&lt;M570&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="warning">
+            <CalcId>14874</CalcId>
+            <CalcId>14875</CalcId>
+            <CalcId>14878</CalcId>
+            <CalcId>14880</CalcId>
+            <CalcId>14881</CalcId>
+            <Msg>A "Készpénzfizetés adószámmal rendelkező jogi személyek, jogi személyiség nélküli társaságok, egyéb szervezetek és egyéni vállalkozók részére" rovatai akkor tölthetők ki, ha a "Készpénzt befogadó (eladó) adatai" részben az adószám kitöltött és az adóazonosító jel üres. (Hibakód=&lt;M567&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>14883</CalcId>
+            <CalcId>14882</CalcId>
+            <Msg>A "Készpénzfizetés adóazonosító jellel rendelkező magánszemélyek részére" rovatai akkor tölthetők ki, ha a "Készpénzt befogadó (eladó) adatai" részben az adószám kitöltött és az adóazonosító jel üres. (Hibakód=&lt;M568&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="warning">
+            <CalcId>14886</CalcId>
+            <CalcId>14884</CalcId>
+            <Msg>A "Készpénzfizetés adószámmal, adóazonosító jellel nem rendelkező személyek (elsődlegesen külföldi cégek, magánszemélyek) részére" rovatai akkor tölthetők ki, ha a "Készpénzt befogadó (eladó) adatai" részben a név és cím kitöltött, az adóazonosító jel és az adószám pedig üres. (Hibakód=&lt;M569&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>14899</CalcId>
+            <Msg>A nyomtatvány "Bejelentés készpénzfizetésről" menüpontja kötelezően kitöltendő! (Hibakód=&lt;M100&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>14853</CalcId>
+            <CalcId>14854</CalcId>
+            <Msg>"A készpénzt befogadó (eladó) adatai" részben ugyanaz az adószám vagy ugyanaz az adóazonosító jel csak egyszer szerepelhet! (Hibakód=&lt;M504&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>14933</CalcId>
+            <Msg>[Nyomtatvány] A Főlap C) blokkjában és a [01] lapon lévő mezők a 3.0 verziótól (2013. évtől) nem tölthetők ki. (Hibakód=&lt;906403/M565&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>14796</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;904449/b006&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>41</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;904445/b002&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>14957</CalcId>
+            <Msg>Az "Azonosító adatok" menüpontban az adózó adószámának első számjegye 4, 5, 6, 7, 9 értékű, akkor adja meg az adóazonosító jelet is! (Hibakód=&lt;M576&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>14916</CalcId>
+            <Msg>Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;352544/z019&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>14917</CalcId>
+            <Msg>A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;352545/z020&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>14918</CalcId>
+            <Msg>[REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;352546/z021&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>14919</CalcId>
+            <Msg>[REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;352547/z022&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>14920</CalcId>
+            <Msg>A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;904462/n018&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>12779</CalcId>
+            <Msg>Hibás az adóhivatal által hibásnak minősített bevallás vonalkódja! Az adóhatóság által hibásnak minősített bejelentés vonalkódját csak abban az esetben lehet kitöltött, ha kiértesítő levelet kapott a már korábban beérkezett 40 jelű nyomtatvány hibájáról. (Hibakód=&lt;904464/M001&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="warning">
+            <CalcId>12780</CalcId>
+            <Msg>Figyelem! Csak akkor tölthető ki a hibásnak minősített bejelentés vonalkódja mező, ha az adóhatóságtól előzőleg elektronikus úton benyújtott, azonos időszakú 40-es nyomtatvány hibája miatt kiértesítő levelet kapott és ezt a hibát/hibákat kívánja jelen nyomtatvánnyal javítani.  A kiértesítő levélben megadott 10 jegyű számsort kell itt feltüntetni! (Hibakód=&lt;904479/M023&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>14783</CalcId>
+            <Msg>Az "Azonosító adatok" menüpontban az adózó adószáma mező kitöltése kötelező! (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>43</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;904442/a003&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>65</CalcId>
+            <Msg>Az "Azonosító adatok" menüpontban az adózó neve mező kitöltése kötelező! (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>14788</CalcId>
+            <CalcId>14787</CalcId>
+            <Msg>Az "Azonosító adatok" menüpontban adja meg az ügyintéző nevét és telefonszámát! (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>56</CalcId>
+            <Msg>Az "Azonosító adatok" menüpontban adja meg a készpénzfizetés időpontját! (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>47</CalcId>
+            <Msg>Az "Azonosító adatok" menüpontban a készpénzfizetés időpontja 2016.01.01 vagy azt követő lehet! (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>14900</CalcId>
+            <CalcId>14872</CalcId>
+            <Msg>"A készpénzt befogadó (eladó) adatai" részben az adóazonosító és adószám közül az egyik tölthető ki. (Hibakód=&lt;M563&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>14846</CalcId>
+            <Msg>"A készpénzt befogadó (eladó) adatai" részben adja meg a készpénzbefogadó adóazonosító jelét, ha a "Készpénzfizetés adóazonosító jellel rendelkező magánszemélyek részére" rész kitöltött.  Ebben az esetben az adószám mező nem lehet kitöltött! (Hibakód=&lt;M542&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="error">
+            <CalcId>14835</CalcId>
+            <CalcId>14830</CalcId>
+            <Msg>"Készpénzfizetés adószámmal, adóazonosító jellel nem rendelkező személyek (elsődlegesen külföldi cégek, magánszemélyek) részére" rész kitöltött, akkor "A készpénzt befogadó (eladó) adatai" részben az adóazonosító jel és az adószám kizárólag üres lehet! (Hibakód=&lt;M562&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>14855</CalcId>
+            <Msg>"A készpénzt befogadó (eladó) adatai" részben az adóazonosító mezőben hibás az adóazonosító! (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>14821</CalcId>
+            <Msg>"A készpénzt befogadó (eladó) adatai" részben adja meg a készpénzbefogadó adószámát, ha a "Készpénzfizetés adószámmal rendelkező jogi személyek, jogi személyiség nélküli társaságok, egyéb szervezetek és egyéni vállalkozók részére" rész kitöltött.  Ebben az esetben az adóazonosító jel mező nem lehet kitöltött! (Hibakód=&lt;M521&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>14856</CalcId>
+            <Msg>"A készpénzt befogadó (eladó) adatai" részben az  adószám mezőben hibás az adószám! (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="fatalerror">
+            <CalcId>14909</CalcId>
+            <Msg>Ha a "Készpénzfizetés adószámmal rendelkező jogi személyek, jogi személyiség nélküli társaságok, egyéb szervezetek és egyéni vállalkozók részére" vagy a "Készpénzfizetés adóazonosító jellel rendelkező magánszemélyek részére" vagy a "Készpénzfizetés adószámmal, adóazonosító jellel nem rendelkező személyek (elsődlegesen külföldi cégek, magánszemélyek) részére" részek valamelyike kitöltött, akkor "A készpénzt befogadó (eladó) adatai" rész kötelezően kitöltendő. (Hibakód=&lt;M572&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="fatalerror">
+            <CalcId>14908</CalcId>
+            <Msg>Ha a "A készpénzt befogadó (eladó) adatai" kitöltött, akkor a "Készpénzfizetés adószámmal rendelkező jogi személyek, jogi személyiség nélküli társaságok, egyéb szervezetek és egyéni vállalkozók részére" vagy a "Készpénzfizetés adóazonosító jellel rendelkező magánszemélyek részére" vagy a "Készpénzfizetés adószámmal, adóazonosító jellel nem rendelkező személyek (elsődlegesen külföldi cégek, magánszemélyek) részére" részek közül pontosan az egyik kötelezően kitöltendő. (Hibakód=&lt;M573&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>14894</CalcId>
+            <Msg>Üres a bejelentés! Kérjük töltse ki vagy törölje! (Hibakód=&lt;M571&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
+            <CalcId>14836</CalcId>
+            <CalcId>14837</CalcId>
+            <Msg>"A készpénzt befogadó (eladó) adatai" részben a készpénzt befogadó neve és címe kötelezően kitöltendő! (Hibakód=&lt;M500&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="fatalerror">
+            <CalcId>14931</CalcId>
+            <Msg>"Készpénzfizetés adószámmal rendelkező jogi személyek, jogi személyiség nélküli társaságok, egyéb szervezetek és egyéni vállalkozók részére" adja meg a kifizetés adatait!  Ha a "A készpénzt befogadó (eladó) adatai" részben az adószám kitöltött és az adóazonosító jel üres, akkor a kifizetés adatainak kitöltése kötelező, egyéb esetben a mezők nem tölthetők ki. (Hibakód=&lt;M564&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>14851</CalcId>
+            <Msg>A "Készpénzfizetés adószámmal rendelkező jogi személyek, jogi személyiség nélküli társaságok, egyéb szervezetek és egyéni vállalkozók részére" részben 5., 6., 7., 8., 9., 10. sorokban szereplő értékek együttesen nem haladhatják meg a 4. sorban szereplő értéket! (Hibakód=&lt;M523&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="fatalerror">
+            <CalcId>14845</CalcId>
+            <CalcId>14938</CalcId>
+            <CalcId>14838</CalcId>
+            <CalcId>14951</CalcId>
+            <Msg>"Készpénzfizetés adóazonosító jellel rendelkező magánszemélyek részére" részben adja meg a készpénzben kifizetett összeget és a vásárolt termék, szolgáltatás rövid megnevezését!  Ha a "A készpénzt befogadó (eladó) adatai" részben az adóazonosító jel kitöltött, és az adószám üres, akkor a kifizetés adatainak kitöltése kötelező, egyéb esetben a mezők nem tölthetők ki. (Hibakód=&lt;M541&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>14954</CalcId>
+            <CalcId>14955</CalcId>
+            <Msg>A vásárolt termék, szolgáltatás rövid megnevezésének második mezője akkor tölthető ki, ha az első mező kitöltött. (Hibakód=&lt;M574&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="fatalerror">
+            <CalcId>14842</CalcId>
+            <CalcId>14941</CalcId>
+            <CalcId>14839</CalcId>
+            <CalcId>14952</CalcId>
+            <Msg>"Készpénzfizetés adószámmal, adóazonosító jellel nem rendelkező személyek (elsődlegesen külföldi cégek, magánszemélyek) részére" részben adja meg a készpénzben kifizetett összeget és a vásárolt termék, szolgáltatás rövid megnevezését!  Ha a "A készpénzt befogadó (eladó) adatai" részben az adózó neve és címe kitöltött, és az adóazonosító jel és az adószám üres, akkor a kifizetés adatainak kitöltése kötelező, egyéb esetben a mezők nem tölthetők ki. (Hibakód=&lt;M561&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>14871</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1011627/w010&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>14844</CalcId>
+            <Msg>Az "Azonosító adatok" menüpontban jelölje a "BEJELENTÉS készpénzfizetésről" menüpontból hány db került kitöltésre. (Hibakód=&lt;M026&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>14921</CalcId>
+            <CalcId>14922</CalcId>
+            <CalcId>14923</CalcId>
+            <CalcId>14924</CalcId>
+            <CalcId>14925</CalcId>
+            <CalcId>14926</CalcId>
+            <CalcId>14927</CalcId>
+            <CalcId>14928</CalcId>
+            <CalcId>14929</CalcId>
+            <CalcId>14930</CalcId>
+            <CalcId>14953</CalcId>
+            <Msg>A Főlap B) blokkjában a levelezési cím mezők a 7.0 verziótól (2022. évtől) nem tölthetők ki. (Hibakód=&lt;906404/M566&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>14804</CalcId>
+            <Msg>BEJELENTÉS készpénzfizetésről menüpont elemeinek számát folyamatos sorszámmal kell ellátni.  (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="error">
+            <CalcId>14901</CalcId>
+            <CalcId>14904</CalcId>
+            <CalcId>14905</CalcId>
+            <Msg>A 02-es lapon a 6., 7., 9. sorok a 7.0 verziótól (2022. évtől) nem tölthetők ki. Számított mezők, értékük üres lehet.  (Hibakód=&lt;906405/M575&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="error">
+            <CalcId>14825</CalcId>
+            <Msg>A "Készpénzfizetés adószámmal rendelkező jogi személyek, jogi személyiség nélküli társaságok, egyéb szervezetek és egyéni vállalkozók részére" részben az "ÁFA adómentes, illetve ÁFA tv. hatályon kívüli, kifizetett összeg" egyenlő a "Készpénzben kifizetett (bruttó) összeg összesen" rovatból levonva a 27, 18 és 5 %-os adókulcsok összegeit. (Hibakód=&lt;M522&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120080</SearchFieldGroupId>
+        <SearchFieldGroupId>120008</SearchFieldGroupId>
+        <SearchWidget id="1" searchBindingType="FIELDGROUP" searchInterruptible="true" searchWidgetBinding="120008" szakrendszerType="ANYK" widgetType="TORZSADATOK">
+            <Search dojoType="Textbox" fid="0CXXXXD50052A" label="Adószám" name="ASZ" normalizedName="asz" required="false" type="INPUT" searcher="true" calculated="false" default="false" help="D_24041.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            <SearchResult defaultViewType="TITLE" resultCopyType="BINDING" showResultType="NONE">
+                <ResultBinding defaultOrder="true" fid="0CXXXXD50054A" label="" name="Adózó neve" orderType="ASC" showType="SHOW"/>
+            </SearchResult>
+            <SearchViewType>FORM</SearchViewType>
+        </SearchWidget>
+        <ValuesList id="1358414111" index="1">
+            <List>akna=2</List>
+            <List>akna-alsó=3</List>
+            <List>akna-felső=4</List>
+            <List>alagút=5</List>
+            <List>alsórakpart=6</List>
+            <List>arborétum=7</List>
+            <List>autóút=8</List>
+            <List>állat és növ.kert=9</List>
+            <List>állomás=10</List>
+            <List>árnyék=11</List>
+            <List>árok=12</List>
+            <List>átjáró=13</List>
+            <List>barakképület=14</List>
+            <List>barlang=15</List>
+            <List>bánya=16</List>
+            <List>bányatelep=17</List>
+            <List>bástya=18</List>
+            <List>bástyája=19</List>
+            <List>bejáró=20</List>
+            <List>bekötőút=21</List>
+            <List>csárda=22</List>
+            <List>csónakházak=23</List>
+            <List>domb=24</List>
+            <List>dűlő=25</List>
+            <List>dűlősor=26</List>
+            <List>dűlőterület=27</List>
+            <List>dűlőút=28</List>
+            <List>egyetemváros=29</List>
+            <List>egyéb=30</List>
+            <List>elágazás=31</List>
+            <List>emlékút=32</List>
+            <List>erdészház=33</List>
+            <List>erdészlak=34</List>
+            <List>erdő=35</List>
+            <List>erdősor=36</List>
+            <List>fasor=37</List>
+            <List>fasora=38</List>
+            <List>felső=39</List>
+            <List>forduló=40</List>
+            <List>föld=41</List>
+            <List>főmérnökség=42</List>
+            <List>főtér=43</List>
+            <List>főút=44</List>
+            <List>gát=45</List>
+            <List>gátőrház=46</List>
+            <List>gátsor=47</List>
+            <List>gyár=48</List>
+            <List>gyártelep=49</List>
+            <List>gyárváros=50</List>
+            <List>gyümölcsös=51</List>
+            <List>határsor=52</List>
+            <List>határút=53</List>
+            <List>ház=54</List>
+            <List>hegy=55</List>
+            <List>hegyhát=56</List>
+            <List>hegyhát dűlő=57</List>
+            <List>hegyhát köz=58</List>
+            <List>hídfő=59</List>
+            <List>hrsz.=61</List>
+            <List>iskola=60</List>
+            <List>játszótér=62</List>
+            <List>kapu=63</List>
+            <List>kastély=64</List>
+            <List>kert=65</List>
+            <List>kertsor=66</List>
+            <List>kilátó=67</List>
+            <List>kioszk=68</List>
+            <List>kocsiszín=69</List>
+            <List>kolónia=70</List>
+            <List>korzó=71</List>
+            <List>kör=72</List>
+            <List>körönd=73</List>
+            <List>körtér=74</List>
+            <List>körút=75</List>
+            <List>körvasútsor=76</List>
+            <List>körzet=77</List>
+            <List>köz=78</List>
+            <List>kultúrpark=79</List>
+            <List>kunyhó=80</List>
+            <List>kút=81</List>
+            <List>kültelek=82</List>
+            <List>lakóház=83</List>
+            <List>lakónegyed=84</List>
+            <List>lakópark=173</List>
+            <List>lakótelep=85</List>
+            <List>lejáró=86</List>
+            <List>lejtő=87</List>
+            <List>lépcső=88</List>
+            <List>liget=89</List>
+            <List>major=90</List>
+            <List>malom=91</List>
+            <List>menedékház=92</List>
+            <List>mélyút=93</List>
+            <List>munkásszálló=94</List>
+            <List>műút=95</List>
+            <List>oldal=96</List>
+            <List>orom=97</List>
+            <List>őrház=98</List>
+            <List>őrházak=99</List>
+            <List>őrházlak=100</List>
+            <List>park=101</List>
+            <List>parkja=102</List>
+            <List>parkoló=173</List>
+            <List>part=103</List>
+            <List>pavilon=174</List>
+            <List>pálya=104</List>
+            <List>pályaudvar=105</List>
+            <List>piac=106</List>
+            <List>pihenő=107</List>
+            <List>pince=108</List>
+            <List>pincesor=109</List>
+            <List>postafiók=1</List>
+            <List>puszta=110</List>
+            <List>rakpart=111</List>
+            <List>repülőtér=112</List>
+            <List>rész=113</List>
+            <List>rét=114</List>
+            <List>sarok=115</List>
+            <List>sánc=116</List>
+            <List>sávház=117</List>
+            <List>sétány=118</List>
+            <List>sor=119</List>
+            <List>sora=120</List>
+            <List>sportpálya=121</List>
+            <List>sporttelep=122</List>
+            <List>stadion=123</List>
+            <List>strandfürdő=124</List>
+            <List>sugárút=125</List>
+            <List>szállás=126</List>
+            <List>szállások=127</List>
+            <List>szer=128</List>
+            <List>szél=129</List>
+            <List>sziget=130</List>
+            <List>szivattyútelep=131</List>
+            <List>szőlő=132</List>
+            <List>szőlőhegy=133</List>
+            <List>szőlők=134</List>
+            <List>tag=135</List>
+            <List>tanya=136</List>
+            <List>tanyák=137</List>
+            <List>telep=138</List>
+            <List>temető=139</List>
+            <List>tere=140</List>
+            <List>tető=141</List>
+            <List>téli kikötő=142</List>
+            <List>tér=143</List>
+            <List>tömb=144</List>
+            <List>turistaház=145</List>
+            <List>udvar=146</List>
+            <List>utak=147</List>
+            <List>utca=148</List>
+            <List>utcája=149</List>
+            <List>út=150</List>
+            <List>útja=151</List>
+            <List>útőrház=152</List>
+            <List>üdülő=153</List>
+            <List>üdülő-part=154</List>
+            <List>üdülő-sor=155</List>
+            <List>üdülő-telep=156</List>
+            <List>vadaskert=157</List>
+            <List>vadászház=158</List>
+            <List>vasútállomás=159</List>
+            <List>vasúti megálló=160</List>
+            <List>vasúti őrház=161</List>
+            <List>vasútsor=162</List>
+            <List>vágóhíd=163</List>
+            <List>vár=164</List>
+            <List>várköz=165</List>
+            <List>város=166</List>
+            <List>vezetőút=167</List>
+            <List>villasor=168</List>
+            <List>vízmű=169</List>
+            <List>völgy=170</List>
+            <List>zsilip=171</List>
+            <List>zug=172</List>
+            <Value>akna</Value>
+            <Value>akna-alsó</Value>
+            <Value>akna-felső</Value>
+            <Value>alagút</Value>
+            <Value>alsórakpart</Value>
+            <Value>arborétum</Value>
+            <Value>autóút</Value>
+            <Value>állat és növ.kert</Value>
+            <Value>állomás</Value>
+            <Value>árnyék</Value>
+            <Value>árok</Value>
+            <Value>átjáró</Value>
+            <Value>barakképület</Value>
+            <Value>barlang</Value>
+            <Value>bánya</Value>
+            <Value>bányatelep</Value>
+            <Value>bástya</Value>
+            <Value>bástyája</Value>
+            <Value>bejáró</Value>
+            <Value>bekötőút</Value>
+            <Value>csárda</Value>
+            <Value>csónakházak</Value>
+            <Value>domb</Value>
+            <Value>dűlő</Value>
+            <Value>dűlősor</Value>
+            <Value>dűlőterület</Value>
+            <Value>dűlőút</Value>
+            <Value>egyetemváros</Value>
+            <Value>egyéb</Value>
+            <Value>elágazás</Value>
+            <Value>emlékút</Value>
+            <Value>erdészház</Value>
+            <Value>erdészlak</Value>
+            <Value>erdő</Value>
+            <Value>erdősor</Value>
+            <Value>fasor</Value>
+            <Value>fasora</Value>
+            <Value>felső</Value>
+            <Value>forduló</Value>
+            <Value>föld</Value>
+            <Value>főmérnökség</Value>
+            <Value>főtér</Value>
+            <Value>főút</Value>
+            <Value>gát</Value>
+            <Value>gátőrház</Value>
+            <Value>gátsor</Value>
+            <Value>gyár</Value>
+            <Value>gyártelep</Value>
+            <Value>gyárváros</Value>
+            <Value>gyümölcsös</Value>
+            <Value>határsor</Value>
+            <Value>határút</Value>
+            <Value>ház</Value>
+            <Value>hegy</Value>
+            <Value>hegyhát</Value>
+            <Value>hegyhát dűlő</Value>
+            <Value>hegyhát köz</Value>
+            <Value>hídfő</Value>
+            <Value>hrsz.</Value>
+            <Value>iskola</Value>
+            <Value>játszótér</Value>
+            <Value>kapu</Value>
+            <Value>kastély</Value>
+            <Value>kert</Value>
+            <Value>kertsor</Value>
+            <Value>kilátó</Value>
+            <Value>kioszk</Value>
+            <Value>kocsiszín</Value>
+            <Value>kolónia</Value>
+            <Value>korzó</Value>
+            <Value>kör</Value>
+            <Value>körönd</Value>
+            <Value>körtér</Value>
+            <Value>körút</Value>
+            <Value>körvasútsor</Value>
+            <Value>körzet</Value>
+            <Value>köz</Value>
+            <Value>kultúrpark</Value>
+            <Value>kunyhó</Value>
+            <Value>kút</Value>
+            <Value>kültelek</Value>
+            <Value>lakóház</Value>
+            <Value>lakónegyed</Value>
+            <Value>lakópark</Value>
+            <Value>lakótelep</Value>
+            <Value>lejáró</Value>
+            <Value>lejtő</Value>
+            <Value>lépcső</Value>
+            <Value>liget</Value>
+            <Value>major</Value>
+            <Value>malom</Value>
+            <Value>menedékház</Value>
+            <Value>mélyút</Value>
+            <Value>munkásszálló</Value>
+            <Value>műút</Value>
+            <Value>oldal</Value>
+            <Value>orom</Value>
+            <Value>őrház</Value>
+            <Value>őrházak</Value>
+            <Value>őrházlak</Value>
+            <Value>park</Value>
+            <Value>parkja</Value>
+            <Value>parkoló</Value>
+            <Value>part</Value>
+            <Value>pavilon</Value>
+            <Value>pálya</Value>
+            <Value>pályaudvar</Value>
+            <Value>piac</Value>
+            <Value>pihenő</Value>
+            <Value>pince</Value>
+            <Value>pincesor</Value>
+            <Value>postafiók</Value>
+            <Value>puszta</Value>
+            <Value>rakpart</Value>
+            <Value>repülőtér</Value>
+            <Value>rész</Value>
+            <Value>rét</Value>
+            <Value>sarok</Value>
+            <Value>sánc</Value>
+            <Value>sávház</Value>
+            <Value>sétány</Value>
+            <Value>sor</Value>
+            <Value>sora</Value>
+            <Value>sportpálya</Value>
+            <Value>sporttelep</Value>
+            <Value>stadion</Value>
+            <Value>strandfürdő</Value>
+            <Value>sugárút</Value>
+            <Value>szállás</Value>
+            <Value>szállások</Value>
+            <Value>szer</Value>
+            <Value>szél</Value>
+            <Value>sziget</Value>
+            <Value>szivattyútelep</Value>
+            <Value>szőlő</Value>
+            <Value>szőlőhegy</Value>
+            <Value>szőlők</Value>
+            <Value>tag</Value>
+            <Value>tanya</Value>
+            <Value>tanyák</Value>
+            <Value>telep</Value>
+            <Value>temető</Value>
+            <Value>tere</Value>
+            <Value>tető</Value>
+            <Value>téli kikötő</Value>
+            <Value>tér</Value>
+            <Value>tömb</Value>
+            <Value>turistaház</Value>
+            <Value>udvar</Value>
+            <Value>utak</Value>
+            <Value>utca</Value>
+            <Value>utcája</Value>
+            <Value>út</Value>
+            <Value>útja</Value>
+            <Value>útőrház</Value>
+            <Value>üdülő</Value>
+            <Value>üdülő-part</Value>
+            <Value>üdülő-sor</Value>
+            <Value>üdülő-telep</Value>
+            <Value>vadaskert</Value>
+            <Value>vadászház</Value>
+            <Value>vasútállomás</Value>
+            <Value>vasúti megálló</Value>
+            <Value>vasúti őrház</Value>
+            <Value>vasútsor</Value>
+            <Value>vágóhíd</Value>
+            <Value>vár</Value>
+            <Value>várköz</Value>
+            <Value>város</Value>
+            <Value>vezetőút</Value>
+            <Value>villasor</Value>
+            <Value>vízmű</Value>
+            <Value>völgy</Value>
+            <Value>zsilip</Value>
+            <Value>zug</Value>
+        </ValuesList>
+        <ValuesList id="17636734" index="2">
+            <List>H=Helyesbítés</List>
+            <Value>H</Value>
+        </ValuesList>
+        <ValuesList id="-504641312" index="3">
+            <List>Afganisztán</List>
+            <List>Albánia</List>
+            <List>Algéria</List>
+            <List>Amerikai Egyesült Államok</List>
+            <List>Amerikai Samoa</List>
+            <List>Andorra</List>
+            <List>Angola</List>
+            <List>Anguilla</List>
+            <List>Antarktisz</List>
+            <List>Antigua és Barbuda</List>
+            <List>Argentína</List>
+            <List>Aruba</List>
+            <List>Ausztrália</List>
+            <List>Ausztria</List>
+            <List>Azerbajdzsán</List>
+            <List>Bahamák</List>
+            <List>Bahrein</List>
+            <List>Banglades</List>
+            <List>Barbados</List>
+            <List>Belgium</List>
+            <List>Belize</List>
+            <List>Belorusszia</List>
+            <List>Benin</List>
+            <List>Bermuda</List>
+            <List>Bhután</List>
+            <List>Bolívia</List>
+            <List>Bosznia-Hercegovina</List>
+            <List>Botswana</List>
+            <List>Bouvet-sziget</List>
+            <List>Brazília</List>
+            <List>Brit Indiai-óceáni Terület</List>
+            <List>Brunei</List>
+            <List>Bulgária</List>
+            <List>Burkina Faso</List>
+            <List>Burundi</List>
+            <List>Chile</List>
+            <List>Ciprus</List>
+            <List>Cocos-szigetek</List>
+            <List>Comoros</List>
+            <List>Cook-szigetek</List>
+            <List>Costa Rica</List>
+            <List>Csád</List>
+            <List>Cseh Köztársaság</List>
+            <List>Dánia</List>
+            <List>Dél-afrikai Köztársaság</List>
+            <List>Dél-Georgia és Dél-Sandwich-szigetek</List>
+            <List>Dominika</List>
+            <List>Dominikai Köztársaság</List>
+            <List>Dzsibuti</List>
+            <List>Ecuador</List>
+            <List>Egyenlítői Guinea</List>
+            <List>Egyesült államok külső szigetei</List>
+            <List>Egyesült Arab Emírségek</List>
+            <List>Egyesült Királyság</List>
+            <List>Egyiptom</List>
+            <List>Elefántcsontpart</List>
+            <List>Eritrea</List>
+            <List>Északi-Mariana-szigetek</List>
+            <List>Észtország</List>
+            <List>Etiópia</List>
+            <List>Falkland-szigetek</List>
+            <List>Faroe-szigetek</List>
+            <List>Fidzsi-szigetek</List>
+            <List>Finnország</List>
+            <List>Francia déli területek</List>
+            <List>Francia Guyana</List>
+            <List>Francia Polinézia</List>
+            <List>Franciaország</List>
+            <List>Fülöp-szigetek</List>
+            <List>Gabon</List>
+            <List>Gambia</List>
+            <List>Ghána</List>
+            <List>Gibraltár</List>
+            <List>Görögország</List>
+            <List>Grenada</List>
+            <List>Grönland</List>
+            <List>Grúzia</List>
+            <List>Guadeloupe</List>
+            <List>Guam-szigetek</List>
+            <List>Guatemala</List>
+            <List>Guinea</List>
+            <List>Guinea-Bissau</List>
+            <List>Guyana</List>
+            <List>Haiti</List>
+            <List>Heard- és McDonald-szigetek</List>
+            <List>Holland Antillák</List>
+            <List>Hollandia</List>
+            <List>Honduras</List>
+            <List>Hongkong</List>
+            <List>Horvátország</List>
+            <List>India</List>
+            <List>Indonézia</List>
+            <List>Irak</List>
+            <List>Irán</List>
+            <List>Írország</List>
+            <List>Ismeretlen</List>
+            <List>Izland</List>
+            <List>Izrael</List>
+            <List>Jamaica</List>
+            <List>Japán</List>
+            <List>Jemen</List>
+            <List>Jersey</List>
+            <List>Jordánia</List>
+            <List>Kajmán-szigetek</List>
+            <List>Kambodzsa</List>
+            <List>Kamerun</List>
+            <List>Kanada</List>
+            <List>Karácsony-szigetek</List>
+            <List>Katar</List>
+            <List>Kazahsztán</List>
+            <List>Kenya</List>
+            <List>Kína</List>
+            <List>Kirgizisztán</List>
+            <List>Kiribati</List>
+            <List>Kolumbia</List>
+            <List>Kongó</List>
+            <List>Kongói Demokratikus Köztársaság</List>
+            <List>Koreai Köztársaság</List>
+            <List>Koreai NDK</List>
+            <List>Közép-Afrikai Köztársaság</List>
+            <List>Kuba</List>
+            <List>Kuwait</List>
+            <List>Laosz</List>
+            <List>Lengyelország</List>
+            <List>Lesotho</List>
+            <List>Lettország</List>
+            <List>Libanon</List>
+            <List>Libéria</List>
+            <List>Líbia</List>
+            <List>Liechtenstein</List>
+            <List>Litvánia</List>
+            <List>Luxemburg</List>
+            <List>Macedónia</List>
+            <List>Madagaszkár</List>
+            <List>Makaó</List>
+            <List>Malajzia</List>
+            <List>Malawi</List>
+            <List>Maldív-szigetek</List>
+            <List>Mali</List>
+            <List>Málta</List>
+            <List>Marokkó</List>
+            <List>Marshall-szigetek</List>
+            <List>Martinique</List>
+            <List>Mauritánia</List>
+            <List>Mauritius</List>
+            <List>Mayotte</List>
+            <List>Mexikó</List>
+            <List>Mikronézia</List>
+            <List>Moldova</List>
+            <List>Monaco</List>
+            <List>Mongólia</List>
+            <List>Montenegró</List>
+            <List>Montserrat</List>
+            <List>Mozambik</List>
+            <List>Myanmar (Burma)</List>
+            <List>Namíbia</List>
+            <List>Nauru</List>
+            <List>Németország</List>
+            <List>Nepál</List>
+            <List>Nicaragua</List>
+            <List>Niger</List>
+            <List>Nigéria</List>
+            <List>Niue</List>
+            <List>Norfolk szigetek</List>
+            <List>Norvégia</List>
+            <List>Nyugat-Szahara</List>
+            <List>Nyugat-Szamoa</List>
+            <List>Olaszország</List>
+            <List>Omán</List>
+            <List>Oroszország</List>
+            <List>Örményország</List>
+            <List>Pakisztán</List>
+            <List>Palau</List>
+            <List>Palesztína</List>
+            <List>Panama</List>
+            <List>Papua Új-Guinea</List>
+            <List>Paraguay</List>
+            <List>Peru</List>
+            <List>Pitcairn-szigetek</List>
+            <List>Portugália</List>
+            <List>Puerto Rico</List>
+            <List>Reunion</List>
+            <List>Románia</List>
+            <List>Ruanda</List>
+            <List>Salamon-szigetek</List>
+            <List>Salvador</List>
+            <List>San Marino</List>
+            <List>Sao Tome és Principe</List>
+            <List>Seychelle-szigetek</List>
+            <List>Sierra Leone</List>
+            <List>Spanyolország</List>
+            <List>Srí Lanka</List>
+            <List>Suriname</List>
+            <List>Svájc</List>
+            <List>Svalbard- és Jan Mayen-szigetek</List>
+            <List>Svédország</List>
+            <List>Szaúd-Arábia</List>
+            <List>Szenegál</List>
+            <List>Szent Ilona</List>
+            <List>Szent Kitts és Nevis</List>
+            <List>Szent Lucia</List>
+            <List>Szent Pierre és Miquelon</List>
+            <List>Szent Vincent és Grenadine-szigetek</List>
+            <List>Szerbia</List>
+            <List>Szingapúr</List>
+            <List>Szíria</List>
+            <List>Szlovákia</List>
+            <List>Szlovénia</List>
+            <List>Szomália</List>
+            <List>Szudán</List>
+            <List>Szváziföld</List>
+            <List>Tadzsikisztán</List>
+            <List>Tajvan</List>
+            <List>Tanzánia</List>
+            <List>Thaiföld</List>
+            <List>Timor Leste</List>
+            <List>Togo</List>
+            <List>Tokelau</List>
+            <List>Tonga</List>
+            <List>Törökország</List>
+            <List>Trinidad és Tobago</List>
+            <List>Tunézia</List>
+            <List>Turks- és Caicos-szigetek</List>
+            <List>Tuvalu</List>
+            <List>Türkmenisztán</List>
+            <List>Uganda</List>
+            <List>Új-Kaledónia</List>
+            <List>Új-Zéland</List>
+            <List>Ukrajna</List>
+            <List>Uruguay</List>
+            <List>Üzbegisztán</List>
+            <List>Vanuatu</List>
+            <List>Vatikán állam</List>
+            <List>Venezuela</List>
+            <List>Vietnám</List>
+            <List>Virgin-szigetek (Brit)</List>
+            <List>Virgin-szigetek (USA)</List>
+            <List>Wallis- és Futuna-szigetek</List>
+            <List>Zambia</List>
+            <List>Zimbabwe</List>
+            <List>Zöld-foki-szigetek</List>
+            <Value>Afganisztán</Value>
+            <Value>Albánia</Value>
+            <Value>Algéria</Value>
+            <Value>Amerikai Egyesült Államok</Value>
+            <Value>Amerikai Samoa</Value>
+            <Value>Andorra</Value>
+            <Value>Angola</Value>
+            <Value>Anguilla</Value>
+            <Value>Antarktisz</Value>
+            <Value>Antigua és Barbuda</Value>
+            <Value>Argentína</Value>
+            <Value>Aruba</Value>
+            <Value>Ausztrália</Value>
+            <Value>Ausztria</Value>
+            <Value>Azerbajdzsán</Value>
+            <Value>Bahamák</Value>
+            <Value>Bahrein</Value>
+            <Value>Banglades</Value>
+            <Value>Barbados</Value>
+            <Value>Belgium</Value>
+            <Value>Belize</Value>
+            <Value>Belorusszia</Value>
+            <Value>Benin</Value>
+            <Value>Bermuda</Value>
+            <Value>Bhután</Value>
+            <Value>Bolívia</Value>
+            <Value>Bosznia-Hercegovina</Value>
+            <Value>Botswana</Value>
+            <Value>Bouvet-sziget</Value>
+            <Value>Brazília</Value>
+            <Value>Brit Indiai-óceáni Terület</Value>
+            <Value>Brunei</Value>
+            <Value>Bulgária</Value>
+            <Value>Burkina Faso</Value>
+            <Value>Burundi</Value>
+            <Value>Chile</Value>
+            <Value>Ciprus</Value>
+            <Value>Cocos-szigetek</Value>
+            <Value>Comoros</Value>
+            <Value>Cook-szigetek</Value>
+            <Value>Costa Rica</Value>
+            <Value>Csád</Value>
+            <Value>Cseh Köztársaság</Value>
+            <Value>Dánia</Value>
+            <Value>Dél-afrikai Köztársaság</Value>
+            <Value>Dél-Georgia és Dél-Sandwich-szigetek</Value>
+            <Value>Dominika</Value>
+            <Value>Dominikai Köztársaság</Value>
+            <Value>Dzsibuti</Value>
+            <Value>Ecuador</Value>
+            <Value>Egyenlítői Guinea</Value>
+            <Value>Egyesült államok külső szigetei</Value>
+            <Value>Egyesült Arab Emírségek</Value>
+            <Value>Egyesült Királyság</Value>
+            <Value>Egyiptom</Value>
+            <Value>Elefántcsontpart</Value>
+            <Value>Eritrea</Value>
+            <Value>Északi-Mariana-szigetek</Value>
+            <Value>Észtország</Value>
+            <Value>Etiópia</Value>
+            <Value>Falkland-szigetek</Value>
+            <Value>Faroe-szigetek</Value>
+            <Value>Fidzsi-szigetek</Value>
+            <Value>Finnország</Value>
+            <Value>Francia déli területek</Value>
+            <Value>Francia Guyana</Value>
+            <Value>Francia Polinézia</Value>
+            <Value>Franciaország</Value>
+            <Value>Fülöp-szigetek</Value>
+            <Value>Gabon</Value>
+            <Value>Gambia</Value>
+            <Value>Ghána</Value>
+            <Value>Gibraltár</Value>
+            <Value>Görögország</Value>
+            <Value>Grenada</Value>
+            <Value>Grönland</Value>
+            <Value>Grúzia</Value>
+            <Value>Guadeloupe</Value>
+            <Value>Guam-szigetek</Value>
+            <Value>Guatemala</Value>
+            <Value>Guinea</Value>
+            <Value>Guinea-Bissau</Value>
+            <Value>Guyana</Value>
+            <Value>Haiti</Value>
+            <Value>Heard- és McDonald-szigetek</Value>
+            <Value>Holland Antillák</Value>
+            <Value>Hollandia</Value>
+            <Value>Honduras</Value>
+            <Value>Hongkong</Value>
+            <Value>Horvátország</Value>
+            <Value>India</Value>
+            <Value>Indonézia</Value>
+            <Value>Irak</Value>
+            <Value>Irán</Value>
+            <Value>Írország</Value>
+            <Value>Ismeretlen</Value>
+            <Value>Izland</Value>
+            <Value>Izrael</Value>
+            <Value>Jamaica</Value>
+            <Value>Japán</Value>
+            <Value>Jemen</Value>
+            <Value>Jersey</Value>
+            <Value>Jordánia</Value>
+            <Value>Kajmán-szigetek</Value>
+            <Value>Kambodzsa</Value>
+            <Value>Kamerun</Value>
+            <Value>Kanada</Value>
+            <Value>Karácsony-szigetek</Value>
+            <Value>Katar</Value>
+            <Value>Kazahsztán</Value>
+            <Value>Kenya</Value>
+            <Value>Kína</Value>
+            <Value>Kirgizisztán</Value>
+            <Value>Kiribati</Value>
+            <Value>Kolumbia</Value>
+            <Value>Kongó</Value>
+            <Value>Kongói Demokratikus Köztársaság</Value>
+            <Value>Koreai Köztársaság</Value>
+            <Value>Koreai NDK</Value>
+            <Value>Közép-Afrikai Köztársaság</Value>
+            <Value>Kuba</Value>
+            <Value>Kuwait</Value>
+            <Value>Laosz</Value>
+            <Value>Lengyelország</Value>
+            <Value>Lesotho</Value>
+            <Value>Lettország</Value>
+            <Value>Libanon</Value>
+            <Value>Libéria</Value>
+            <Value>Líbia</Value>
+            <Value>Liechtenstein</Value>
+            <Value>Litvánia</Value>
+            <Value>Luxemburg</Value>
+            <Value>Macedónia</Value>
+            <Value>Madagaszkár</Value>
+            <Value>Makaó</Value>
+            <Value>Malajzia</Value>
+            <Value>Malawi</Value>
+            <Value>Maldív-szigetek</Value>
+            <Value>Mali</Value>
+            <Value>Málta</Value>
+            <Value>Marokkó</Value>
+            <Value>Marshall-szigetek</Value>
+            <Value>Martinique</Value>
+            <Value>Mauritánia</Value>
+            <Value>Mauritius</Value>
+            <Value>Mayotte</Value>
+            <Value>Mexikó</Value>
+            <Value>Mikronézia</Value>
+            <Value>Moldova</Value>
+            <Value>Monaco</Value>
+            <Value>Mongólia</Value>
+            <Value>Montenegró</Value>
+            <Value>Montserrat</Value>
+            <Value>Mozambik</Value>
+            <Value>Myanmar (Burma)</Value>
+            <Value>Namíbia</Value>
+            <Value>Nauru</Value>
+            <Value>Németország</Value>
+            <Value>Nepál</Value>
+            <Value>Nicaragua</Value>
+            <Value>Niger</Value>
+            <Value>Nigéria</Value>
+            <Value>Niue</Value>
+            <Value>Norfolk szigetek</Value>
+            <Value>Norvégia</Value>
+            <Value>Nyugat-Szahara</Value>
+            <Value>Nyugat-Szamoa</Value>
+            <Value>Olaszország</Value>
+            <Value>Omán</Value>
+            <Value>Oroszország</Value>
+            <Value>Örményország</Value>
+            <Value>Pakisztán</Value>
+            <Value>Palau</Value>
+            <Value>Palesztína</Value>
+            <Value>Panama</Value>
+            <Value>Papua Új-Guinea</Value>
+            <Value>Paraguay</Value>
+            <Value>Peru</Value>
+            <Value>Pitcairn-szigetek</Value>
+            <Value>Portugália</Value>
+            <Value>Puerto Rico</Value>
+            <Value>Reunion</Value>
+            <Value>Románia</Value>
+            <Value>Ruanda</Value>
+            <Value>Salamon-szigetek</Value>
+            <Value>Salvador</Value>
+            <Value>San Marino</Value>
+            <Value>Sao Tome és Principe</Value>
+            <Value>Seychelle-szigetek</Value>
+            <Value>Sierra Leone</Value>
+            <Value>Spanyolország</Value>
+            <Value>Srí Lanka</Value>
+            <Value>Suriname</Value>
+            <Value>Svájc</Value>
+            <Value>Svalbard- és Jan Mayen-szigetek</Value>
+            <Value>Svédország</Value>
+            <Value>Szaúd-Arábia</Value>
+            <Value>Szenegál</Value>
+            <Value>Szent Ilona</Value>
+            <Value>Szent Kitts és Nevis</Value>
+            <Value>Szent Lucia</Value>
+            <Value>Szent Pierre és Miquelon</Value>
+            <Value>Szent Vincent és Grenadine-szigetek</Value>
+            <Value>Szerbia</Value>
+            <Value>Szingapúr</Value>
+            <Value>Szíria</Value>
+            <Value>Szlovákia</Value>
+            <Value>Szlovénia</Value>
+            <Value>Szomália</Value>
+            <Value>Szudán</Value>
+            <Value>Szváziföld</Value>
+            <Value>Tadzsikisztán</Value>
+            <Value>Tajvan</Value>
+            <Value>Tanzánia</Value>
+            <Value>Thaiföld</Value>
+            <Value>Timor Leste</Value>
+            <Value>Togo</Value>
+            <Value>Tokelau</Value>
+            <Value>Tonga</Value>
+            <Value>Törökország</Value>
+            <Value>Trinidad és Tobago</Value>
+            <Value>Tunézia</Value>
+            <Value>Turks- és Caicos-szigetek</Value>
+            <Value>Tuvalu</Value>
+            <Value>Türkmenisztán</Value>
+            <Value>Uganda</Value>
+            <Value>Új-Kaledónia</Value>
+            <Value>Új-Zéland</Value>
+            <Value>Ukrajna</Value>
+            <Value>Uruguay</Value>
+            <Value>Üzbegisztán</Value>
+            <Value>Vanuatu</Value>
+            <Value>Vatikán állam</Value>
+            <Value>Venezuela</Value>
+            <Value>Vietnám</Value>
+            <Value>Virgin-szigetek (Brit)</Value>
+            <Value>Virgin-szigetek (USA)</Value>
+            <Value>Wallis- és Futuna-szigetek</Value>
+            <Value>Zambia</Value>
+            <Value>Zimbabwe</Value>
+            <Value>Zöld-foki-szigetek</Value>
+        </ValuesList>
+        <ValuesList id="277627303" index="4">
+            <List>K=0</List>
+            <List>N=1</List>
+            <Value>K</Value>
+            <Value>N</Value>
+        </ValuesList>
+        <ValuesList id="166179926" index="5">
+            <List>16.67</List>
+            <List>20</List>
+            <List>21.26</List>
+            <Value>16.67</Value>
+            <Value>20</Value>
+            <Value>21.26</Value>
+        </ValuesList>
+        <ValuesList id="-185164358" index="6">
+            <List>13.04</List>
+            <List>15.25</List>
+            <Value>13.04</Value>
+            <Value>15.25</Value>
+        </ValuesList>
+        <ValuesList id="-66610894" index="7">
+            <List>4.76</List>
+            <Value>4.76</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
